@@ -48,11 +48,14 @@ BTC: 1... | Balance: 0.00045
 
 
 ## Project Structure
+
+```text
 .
-├── wallet-cracker.py   (main script)
-├── bip39.txt          (BIP-39 wordlist (auto-downloaded))
-├── found.txt          (findings log (created on first hit))
-└── requirements.txt   (dependencies)
+├── wallet-cracker.py   # Main script
+├── bip39.txt           # BIP-39 wordlist (auto-downloaded)
+├── found.txt           # Findings log (created on first hit)
+└── requirements.txt    # Dependencies
+```
 
 ## Limitations & Warnings
 - Public APIs — blockstream.info, ethbook.guarda.co, bsc-nn.atomicwallet.io have rate limits and may be unavailable.Add time.sleep() and exception handling for high-frequency requests.
