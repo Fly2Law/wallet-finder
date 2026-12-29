@@ -1,6 +1,6 @@
-### Wallet Finder
+# Wallet Finder
 
-# A Python tool that generates random 12-word BIP39 mnemonics and checks balances on Ethereum, BNB Smart Chain, and Bitcoin through public blockchain APIs.
+## A Python tool that generates random 12-word BIP39 mnemonics and checks balances on Ethereum, BNB Smart Chain, and Bitcoin through public blockchain APIs.
 
 **Instructions:**
 1. Download the script, run it on VS Studio or Windows terminal
@@ -15,11 +15,11 @@
    - ETH / BNB — Atomic Wallet / Guarda (`ethbook.guarda.co`, `bsc-nn.atomicwallet.io`)
    - BTC — Blockstream Esplora (`blockstream.info`)
 
-# Requirements:
+## Requirements:
 - Python 3.8+
 - VS Studio(option)
 
-# Windows (Install Dependencies with PIP)
+## Windows (Install Dependencies with PIP)
 ```sh
 pip install cryptofuzz
 pip install colorthon
@@ -27,7 +27,7 @@ pip install requests
 pip install requests-random-user-agent
 ```
 
-# On first run, the script automatically downloads bip39.txt (the 2048-word BIP-39 wordlist) from GitHub if the file is not already in the directory.
+### On first run, the script automatically downloads bip39.txt (the 2048-word BIP-39 wordlist) from GitHub if the file is not already in the directory.
 
 ## Address Derivation
 | Asset|           Method                  |        Notes          |
@@ -36,7 +36,7 @@ pip install requests-random-user-agent
 | BNB  |        same eth_addr              | BSC is EVM-compatible |
 | BTC  |util.hex_to_addr(convert_hex, True)| compressed P2PKH 1... |
 
-# Saving Findings
+## Saving Findings
 When any asset has a non-zero balance, an entry is appended to found.txt:
 ```text
 [2011-12-02]
@@ -47,7 +47,7 @@ BNB: 0x... | Balance: 0.5
 BTC: 1... | Balance: 0.00045
 ```
 
-# Project Structure
+## Project Structure
 
 ```text
 .
@@ -57,14 +57,14 @@ BTC: 1... | Balance: 0.00045
 └── requirements.txt    # Dependencies
 ```
 
-# Limitations & Warnings
+## Limitations & Warnings
 - Public APIs — blockstream.info, ethbook.guarda.co, bsc-nn.atomicwallet.io have rate limits and may be unavailable.Add time.sleep() and exception handling for high-frequency requests.
 
 - No try/except around requests.get in the original version - the script crashes on network errors. Wrap all requests defensively.
 
 - Confirmed balance only — mempool_stats (unconfirmed transactions) is not included.
 
-# Make a donation 
+## Make a donation 
 
 - BTC: `bc1qdcttch9mr27vas2r4d6gvdkfmuk69wwjzxtckk`
 - ETH: `0xf5496AAB708c4049D93184befDD15f678892a2bC`
