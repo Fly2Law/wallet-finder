@@ -38,14 +38,14 @@ pip install requests-random-user-agent
 
 ## Saving Findings
 When any asset has a non-zero balance, an entry is appended to found.txt:
-
+```text
 [2011-12-02]
 Mnemonic: word1 word2 ... word12
 Private Key: 0xabc123...
 ETH: 0x... | Balance: 0.0123
 BNB: 0x... | Balance: 0.5
 BTC: 1... | Balance: 0.00045
-
+```
 
 ## Project Structure
 
@@ -65,9 +65,10 @@ BTC: 1... | Balance: 0.00045
 - Confirmed balance only — mempool_stats (unconfirmed transactions) is not included.
 
 ## Make a donation 
-BTC: bc1qdcttch9mr27vas2r4d6gvdkfmuk69wwjzxtckk
-ETH: 0xf5496AAB708c4049D93184befDD15f678892a2bC
-SOL: A54o7LysingByhVPdhLXGLxZtBxavDVfr8p2mW4YFX21
+
+- BTC: `bc1qdcttch9mr27vas2r4d6gvdkfmuk69wwjzxtckk`
+- ETH: `0xf5496AAB708c4049D93184befDD15f678892a2bC`
+- SOL: `A54o7LysingByhVPdhLXGLxZtBxavDVfr8p2mW4YFX21`
 
 **Good luck!**
 
