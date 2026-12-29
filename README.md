@@ -2,9 +2,9 @@
 
 ## A Python tool that generates random 12-word BIP39 mnemonics and checks balances on Ethereum, BNB Smart Chain, and Bitcoin through public blockchain APIs.
 
-**Instructions:**
+## Instructions:
 1. Download the script, run it on VS Studio or Windows terminal
-# The script runs an infinite loop that:
+**The script runs an infinite loop that:**
 2. Change **MNEMONIC_LENGTH** to 24/18/12/8-word mnemonic from the BIP-39 wordlist (2048 words)
 3. Converts the mnemonic into a private key (hex) via `cryptofuzz`.
 4. Derives addresses:
