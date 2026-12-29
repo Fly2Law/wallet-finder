@@ -1,5 +1,5 @@
 # Wallet Finder
-<img width="350" height="500" alt="image" src="/icon-head.png" />
+<img width="750" height="500" alt="image" src="/icon-head.png" />
 
 ## A Python tool that generates random 12-word BIP39 mnemonics and checks balances on Ethereum, BNB Smart Chain, and Bitcoin through public blockchain APIs.
 
