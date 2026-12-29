@@ -71,7 +71,7 @@ BTC: 1... | Balance: 0.00045
 - ETH: `0xf5496AAB708c4049D93184befDD15f678892a2bC`
 - SOL: `A54o7LysingByhVPdhLXGLxZtBxavDVfr8p2mW4YFX21`
 
-**Good luck!**
+**Thanks & Good Luck!**
 
 # Disclaimer
 **This project is for educational purposes — to study BIP-39, BIP-32, address derivation, and blockchain API usage. Using it to access walletswithout the owner's permission is illegal.**
